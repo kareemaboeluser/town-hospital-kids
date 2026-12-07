@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>مستشفى تاون — عيادة الأطفال بالتجمع الخامس</title>
+<meta name="description" content="قسم الأطفال بمستشفى تاون في التجمع الخامس: متابعة النمو، وأمراض الأطفال الشائعة، وطوارئ تعمل 24 ساعة. الخط الساخن 15276.">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+:root{--mint:#06D6A0;--pink:#EF476F;--yellow:#FFB703;--blue:#2B59C3;--cream:#FFF8E7;--ink:#22303C;--mute:#5A6B7B;--card:#fff;--r:28px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;padding-top:26px;background:var(--cream);color:var(--ink);font-family:'Tajawal','Segoe UI',sans-serif;font-size:18px;line-height:1.8}
+h1,h2,h3{margin:0;font-family:'Baloo Bhaijaan 2','Tajawal',sans-serif;font-weight:700;line-height:1.35}
+p{margin:0}
+a{color:inherit}
+.dbar{position:fixed;top:0;left:0;right:0;height:26px;display:flex;align-items:center;justify-content:center;font-size:12.5px;letter-spacing:0;background:#FFF1CF;color:#7A5A00;z-index:90;border-bottom:1px solid #F2DFA8}
+.skip{position:absolute;inset-inline-start:-9999px;top:0;background:var(--blue);color:#fff;padding:12px 18px;border-radius:0 0 var(--r) var(--r);z-index:120}
+.skip:focus{inset-inline-start:12px}
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-inline:20px}
+/* header */
+.hd{position:sticky;top:26px;z-index:80;background:rgba(255,248,231,.92);backdrop-filter:blur(8px);border-bottom:1px solid #F0E3C4}
+.hd__in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand__dot{width:44px;height:44px;border-radius:16px;background:var(--mint);display:grid;place-items:center;color:#053B2C;font-weight:800;font-family:'Baloo 2',sans-serif;font-size:20px}
+.brand__n{font-family:'Baloo Bhaijaan 2',sans-serif;font-size:21px;font-weight:700}
+.brand__s{font-size:13.5px;color:var(--mute);line-height:1.2}
+.hd__c{display:flex;align-items:center;gap:10px}
+.tel{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:999px;min-height:48px}
+.tel span{font-family:'Baloo 2',sans-serif;font-size:19px}
+/* hero */
+.hero{padding-block:44px 8px}
+.hero__card{background:var(--card);border-radius:var(--r);padding:36px 32px;box-shadow:0 18px 40px -28px rgba(34,48,60,.5);border:1px solid #F1E4C6}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#E7FBF4;color:#056B4E;border-radius:999px;padding:8px 16px;font-weight:700;font-size:15.5px}
+h1{font-size:clamp(30px,4.6vw,52px);margin-block:18px 12px}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--mute);max-width:62ch}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chip{background:#FFF;border:1.5px solid #EFE1C0;border-radius:999px;padding:9px 16px;font-size:15.5px;font-weight:500}
+.chip b{font-weight:700}
+/* steps */
+.steps{margin-top:30px;background:var(--card);border-radius:var(--r);border:1px solid #F1E4C6;padding:26px 24px 30px;box-shadow:0 18px 40px -30px rgba(34,48,60,.45)}
+.steps h2{font-size:clamp(22px,2.6vw,28px)}
+.steps p.s{color:var(--mute);font-size:16.5px;margin-top:6px}
+.rail{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px;position:relative}
+.step{position:relative;background:#FFFDF6;border:2px solid #EFE1C0;border-radius:22px;padding:18px 14px;text-align:center;cursor:pointer;font:inherit;color:var(--ink);min-height:132px;transition:transform 300ms cubic-bezier(.34,1.56,.64,1),border-color 200ms,background 200ms}
+.step:hover{transform:translateY(-4px) rotate(-2deg)}
+.step[aria-selected="true"]{border-color:var(--mint);background:#EFFFF9}
+.step__n{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;margin:0 auto 10px;font-family:'Baloo 2',sans-serif;font-weight:800;color:#fff;font-size:17px}
+.step b{display:block;font-size:17.5px}
+.step small{display:block;color:var(--mute);font-size:14.5px;line-height:1.5;margin-top:4px}
+.step:nth-child(1) .step__n{background:var(--blue)}
+.step:nth-child(2) .step__n{background:var(--mint)}
+.step:nth-child(3) .step__n{background:var(--pink)}
+.step:nth-child(4) .step__n{background:var(--yellow);color:#4A3200}
+.panel{margin-top:20px;border-radius:22px;background:#F7FFF9;border:2px dashed #BFEEDD;padding:24px 22px}
+.panel h3{font-size:21px}
+.panel p{color:var(--ink);margin-top:8px;font-size:17.5px}
+.panel .mini{color:var(--mute);font-size:15.5px;margin-top:10px}
+.panel__acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:14px 22px;font:inherit;font-weight:700;text-decoration:none;min-height:52px;border:2px solid transparent;cursor:pointer;transition:transform 300ms cubic-bezier(.34,1.56,.64,1)}
+.btn:hover{transform:translateY(-2px)}
+.btn--p{background:var(--pink);color:#fff}
+.btn--g{background:var(--mint);color:#04372A}
+.btn--o{background:#fff;border-color:var(--blue);color:var(--blue)}
+/* gift card */
+.gift{margin-top:18px;border-radius:22px;background:#FFFBEC;border:2px solid #FFE3A6;padding:22px;display:none}
+.gift[data-open="true"]{display:block}
+.gift__row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.gift__badge{width:64px;height:64px;border-radius:20px;background:var(--yellow);display:grid;place-items:center;font-size:30px}
+/* band */
+.band{margin:44px 0 0}
+.band img{display:block;width:100%;height:clamp(220px,38vw,440px);object-fit:cover}
+/* wave */
+.wave{display:block;width:100%;height:auto;margin-top:-2px}
+/* sections */
+section{padding-block:clamp(52px,7vw,84px)}
+h2{font-size:clamp(26px,3.4vw,40px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:28px}
+.card{background:var(--card);border-radius:var(--r);padding:26px 24px;border:1px solid #F1E4C6;box-shadow:0 16px 34px -30px rgba(34,48,60,.5);transition:transform 300ms cubic-bezier(.34,1.56,.64,1)}
+.card:hover{transform:translateY(-6px) rotate(-2deg)}
+.card h3{font-size:20px}
+.card p{color:var(--mute);margin-top:8px;font-size:16.5px}
+.card__i{width:52px;height:52px;border-radius:18px;display:grid;place-items:center;margin-bottom:14px;background:#E7FBF4;color:#056B4E;font-family:'Baloo 2',sans-serif;font-weight:800;font-size:19px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:26px}
+.fact{background:#fff;border-radius:20px;padding:18px 20px;border:1px solid #F1E4C6}
+.fact b{display:block;font-family:'Baloo Bhaijaan 2',sans-serif;font-size:19px}
+.fact span{color:var(--mute);font-size:16px}
+.note{margin-top:26px;background:#FFF1CF;border-radius:20px;padding:18px 20px;font-size:16px;color:#5C4700}
+.ft{background:#22303C;color:#E9EEF2;padding-block:40px 30px;margin-top:0}
+.ft a{color:#9FE8D2;text-decoration:none}
+.ft__in{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;font-size:16.5px}
+.ft .line{margin-top:22px;font-size:14.5px;color:#A9B7C2;line-height:1.7;max-width:80ch}
+@media (max-width:720px){.rail{grid-template-columns:1fr 1fr}.step{min-height:auto;padding:14px 10px}.hero__card{padding:26px 20px}.hd__in{min-height:64px}.brand__s{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.card:hover,.step:hover,.btn:hover{transform:none}}
+@media print{.dbar,.hd,.ft,.steps,.band,.card,.facts{display:none!important}.gift{display:block!important;border:2px solid #000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<div class="dbar" role="note">نسخة تجريبية غير رسمية</div>
+
+<header class="hd">
+  <div class="wrap hd__in">
+    <a class="brand" href="#main">
+      <span class="brand__dot" aria-hidden="true">T</span>
+      <span>
+        <span class="brand__n">مستشفى تاون</span>
+        <span class="brand__s">عيادة الأطفال · التجمع الخامس</span>
+      </span>
+    </a>
+    <div class="hd__c">
+      <a class="tel" href="tel:15276">الخط الساخن <span dir="ltr">15276</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap hero">
+    <div class="hero__card">
+      <span class="eyebrow">● عيادة أطفال · مفتوحة ٢٤ ساعة</span>
+      <h1>زيارة الطفل تبدأ بسؤال، وتنتهي بخطة واضحة</h1>
+      <p class="lead">قسم الأطفال بمستشفى تاون يتابع صحة طفلك: المتابعة الدورية للنمو، وعلاج نزلات البرد والحساسية وأمراض الأطفال الشائعة، مع قسم طوارئ يعمل ٢٤ ساعة للحالات العاجلة ومنها إصابات الرأس.</p>
+      <div class="chips">
+        <span class="chip"><b>القاهرة الجديدة</b> · التجمع الخامس</span>
+        <span class="chip">مفتوح <b>٢٤ ساعة</b></span>
+        <span class="chip">الخط الساخن <b dir="ltr">15276</b></span>
+      </div>
+    </div>
+
+    <div class="steps">
+      <h2>أربع خطوات للزيارة</h2>
+      <p class="s">اضغط على أي خطوة لترى ما يقوله المستشفى عنها. كل ما هنا منشور على صفحة القسم، ولا يوجد سعر ولا مدة في الصفحة.</p>
+      <div class="rail" role="tablist" aria-label="خطوات الزيارة">
+        <button class="step" role="tab" id="s1" aria-controls="p1" aria-selected="true" data-i="0">
+          <span class="step__n" aria-hidden="true">١</span><b>الاستقبال</b><small>الوصول والتسجيل</small>
+        </button>
+        <button class="step" role="tab" id="s2" aria-controls="p1" aria-selected="false" data-i="1">
+          <span class="step__n" aria-hidden="true">٢</span><b>الكشف</b><small>عيادة الأطفال</small>
+        </button>
+        <button class="step" role="tab" id="s3" aria-controls="p1" aria-selected="false" data-i="2">
+          <span class="step__n" aria-hidden="true">٣</span><b>الخطة</b><small>ما بعد الكشف</small>
+        </button>
+        <button class="step" role="tab" id="s4" aria-controls="p1" aria-selected="false" data-i="3">
+          <span class="step__n" aria-hidden="true">٤</span><b>الهدية</b><small>بطاقة للطفل</small>
+        </button>
+      </div>
+      <div class="panel" id="p1" role="tabpanel" aria-labelledby="s1" tabindex="0">
+        <h3 id="pTitle">الاستقبال</h3>
+        <p id="pBody">المستشفى في التجمع الخامس بالقاهرة الجديدة، وقسم الطوارئ يعمل ٢٤ ساعة. الحجز والاستفسار على الخط الساخن 15276.</p>
+        <p class="mini" id="pMini">هذه الخطوة تعرض ما تنشره صفحة القسم عن الوصول والحجز.</p>
+        <div class="panel__acts">
+          <a class="btn btn--p" href="tel:15276">احجز موعدًا</a>
+          <a class="btn btn--o" href="https://townhospitaleg.com/pediatrics/" rel="noopener">صفحة القسم</a>
+        </div>
+        <div class="gift" id="gift" data-open="false">
+          <div class="gift__row">
+            <span class="gift__badge" aria-hidden="true">★</span>
+            <div>
+              <h3 style="font-size:19px">بطاقة زيارة يطبعها الطفل</h3>
+              <p style="font-size:16.5px;color:var(--mute)">بطاقة صغيرة يكتب فيها الطفل اسمه ويرسم شيئًا، وتُطبع من هذه الصفحة. هذه إضافة من التصميم التجريبي وليست خدمة يعلنها المستشفى.</p>
+            </div>
+          </div>
+          <div class="panel__acts">
+            <button class="btn btn--g" type="button" onclick="window.print()">اطبع البطاقة</button>
+            <button class="btn btn--o" type="button" id="giftClose">إغلاق</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <figure class="band">
+    <img src="assets/img/band-blocks.jpg" alt="مكعبات خشبية ملوّنة" width="1800" height="900" loading="lazy">
+  </figure>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#FFF8E7" d="M0,48 C240,90 480,6 720,36 C960,66 1200,84 1440,40 L1440,90 L0,90 Z"/></svg>
+
+  <section>
+    <div class="wrap">
+      <h2>ما يذكره القسم</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card__i" aria-hidden="true">ن</div>
+          <h3>متابعة النمو</h3>
+          <p>المتابعة الدورية للنمو جزء من عمل القسم كما تنشره صفحته.</p>
+        </article>
+        <article class="card">
+          <div class="card__i" aria-hidden="true">ح</div>
+          <h3>أمراض الأطفال الشائعة</h3>
+          <p>نزلات البرد والحساسية وأمراض الأطفال الشائعة.</p>
+        </article>
+        <article class="card">
+          <div class="card__i" aria-hidden="true">ط</div>
+          <h3>طوارئ ٢٤ ساعة</h3>
+          <p>قسم طوارئ يعمل على مدار اليوم للحالات العاجلة، ومنها إصابات الرأس.</p>
+        </article>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>العنوان</b><span>القاهرة الجديدة — التجمع الخامس</span></div>
+        <div class="fact"><b>الهاتف</b><span dir="ltr">15276</span></div>
+        <div class="fact"><b>المواعيد</b><span>مفتوح ٢٤ ساعة</span></div>
+      </div>
+      <div class="note">لا تنشر صفحة القسم أسعارًا ولا مدة للكشف، ولذلك لا يظهر أي سعر أو مدة في هذه الصفحة. التأكيد النهائي عند الحجز على 15276.</div>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__in">
+      <div><b>مستشفى تاون — قسم الأطفال</b><br>التجمع الخامس، القاهرة الجديدة<br><a href="tel:15276" dir="ltr">15276</a></div>
+      <div><a href="https://townhospitaleg.com/pediatrics/" rel="noopener">townhospitaleg.com/pediatrics</a></div>
+    </div>
+    <p class="line">هذه صفحة تجريبية غير رسمية أُعدّت لعرض تصميم مقترح، وليست الموقع الرسمي للمستشفى. المعلومات الواردة فيها منشورة على الموقع الرسمي، ولا تُغني عن استشارة الطبيب.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var steps=[].slice.call(document.querySelectorAll('.step')),
+      title=document.getElementById('pTitle'),
+      body=document.getElementById('pBody'),
+      mini=document.getElementById('pMini'),
+      gift=document.getElementById('gift'),
+      panel=document.getElementById('p1');
+  var data=[
+    {t:'الاستقبال',b:'المستشفى في التجمع الخامس بالقاهرة الجديدة، وقسم الطوارئ يعمل ٢٤ ساعة. الحجز والاستفسار على الخط الساخن 15276.',m:'هذه الخطوة تعرض ما تنشره صفحة القسم عن الوصول والحجز.'},
+    {t:'الكشف',b:'عيادة الأطفال يتابع فيها استشاريو وأطباء الأطفال الحالة: المتابعة الدورية للنمو، ونزلات البرد والحساسية وأمراض الأطفال الشائعة.',m:'الوصف أعلاه من صفحة القسم، ولا تنشر الصفحة مدة الكشف.'},
+    {t:'الخطة',b:'بعد الكشف يوضح الطبيب ما يلزم للحالة. والحالات العاجلة، ومنها إصابات الرأس، يتعامل معها قسم الطوارئ على مدار ٢٤ ساعة.',m:'الصفحة لا تنشر تفاصيل خطط العلاج أو أسعارها.'},
+    {t:'الهدية',b:'خطوة رابعة في هذا التصميم: بطاقة صغيرة يكتب عليها الطفل اسمه وتُطبع من الصفحة.',m:'هذه إضافة من التصميم التجريبي، وليست خدمة يعلنها المستشفى.'}
+  ];
+  function pick(i){
+    steps.forEach(function(s,k){s.setAttribute('aria-selected', k===i?'true':'false');});
+    title.textContent=data[i].t; body.textContent=data[i].b; mini.textContent=data[i].m;
+    var g=(i===3); gift.setAttribute('data-open', g?'true':'false');
+    panel.setAttribute('aria-labelledby', steps[i].id);
+  }
+  steps.forEach(function(s,i){
+    s.addEventListener('click',function(){pick(i)});
+    s.addEventListener('keydown',function(e){
+      if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+        e.preventDefault();
+        var n=(i+(e.key==='ArrowLeft'?1:-1)+steps.length)%steps.length;
+        steps[n].focus(); pick(n);
+      }
+    });
+  });
+  document.getElementById('giftClose').addEventListener('click',function(){
+    gift.setAttribute('data-open','false'); steps[0].focus(); pick(0);
+  });
+  pick(0);
+})();
+</script>
+</body>
+</html>
